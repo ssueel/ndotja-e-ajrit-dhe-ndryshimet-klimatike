@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ndotja e Ajrit & Ndryshimet Klimatike</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f0f9ff;
+    color: #222;
+}
+
+header {
+    background: #0284c7;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 { margin: 0; }
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    color: #0284c7;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0284c7;
+    color: white;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌫️ Ndotja e Ajrit & Ndryshimet Klimatike 🌍</h1>
+    <p>Projekt i detajuar shkollor</p>
+</header>
+
+<div class="container">
+
+    <!-- NDOTJA E AJRIT -->
+    <div class="card">
+        <h2>🌫️ Ndotja e Ajrit</h2>
+        <p>
+            Ndotja e ajrit është prania e substancave të dëmshme në atmosferë që ndikojnë negativisht në shëndetin e njeriut dhe mjedisin.
+            Këto substanca përfshijnë gazra toksike, grimca të imëta dhe kimikate industriale.
+        </p>
+        <p>
+            Burimet kryesore janë: makinat, fabrikat, termocentralet dhe djegia e mbeturinave.
+            Në qytete të mëdha, ndotja krijon smog që ul dukshmërinë dhe rrit rrezikun e sëmundjeve.
+        </p>
+        <p>
+            Ndotja e ajrit është një problem global që prek çdo vend dhe çdo njeri.
+        </p>
+    </div>
+
+    <!-- KLIMA -->
+    <div class="card">
+        <h2>🌍 Ndryshimet Klimatike</h2>
+        <p>
+            Ndryshimet klimatike janë ndryshime afatgjata të klimës së Tokës, duke përfshirë temperaturën, reshjet dhe modelet e motit.
+        </p>
+        <p>
+            Ato ndodhin natyrshëm, por sot janë përshpejtuar nga aktiviteti njerëzor si djegia e karburanteve fosile dhe shpyllëzimi.
+        </p>
+        <p>
+            Rritja e temperaturës globale po ndikon në ekosisteme, oqeane dhe jetën e njerëzve.
+        </p>
+    </div>
+
+    <!-- EFekti serrë -->
+    <div class="card">
+        <h2>🌡️ Efekti Serrë</h2>
+        <p>
+            Efekti serrë është një proces natyror ku gazrat në atmosferë mbajnë nxehtësinë e Diellit.
+            Pa këtë efekt, Toka do ishte shumë e ftohtë për jetë.
+        </p>
+        <p>
+            Problemi ndodh kur rritet sasia e CO₂ dhe metanit, duke bllokuar më shumë nxehtësi dhe duke shkaktuar ngrohje globale.
+        </p>
+        <p>
+            Ky proces është arsyeja kryesore e ndryshimeve klimatike moderne.
+        </p>
+    </div>
+
+    <!-- PASOJAT -->
+    <div class="card">
+        <h2>😷 Pasojat</h2>
+        <ul>
+            <li>Sëmundje të mushkërive dhe zemrës</li>
+            <li>Rritje e temperaturave globale</li>
+            <li>Shkrirje e akullnajave</li>
+            <li>Përmbytje dhe thatësira</li>
+            <li>Zhdukje e specieve</li>
+            <li>Dëme ekonomike dhe sociale</li>
+        </ul>
+    </div>
+
+    <!-- ZGJIDHJET -->
+    <div class="card">
+        <h2>🌱 Zgjidhjet</h2>
+        <ul>
+            <li>Përdorimi i energjisë diellore dhe të erës</li>
+            <li>Ulja e përdorimit të makinave</li>
+            <li>Mbjellja e pemëve</li>
+            <li>Riciklimi i mbeturinave</li>
+            <li>Kontrolli i industrisë</li>
+            <li>Ndërgjegjësimi i njerëzve</li>
+        </ul>
+    </div>
+
+    <!-- GRAFIK -->
+    <div class="card">
+        <h2>📊 Burimet e ndotjes</h2>
+        <canvas id="chart"></canvas>
+    </div>
+
+</div>
+
+<footer>
+    🌍 Çdo veprim i vogël ndihmon në mbrojtjen e Tokës
+</footer>
+
+<script>
+const ctx = document.getElementById('chart');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: ['Transporti', 'Industria', 'Energjia', 'Bujqësia', 'Mbeturina', 'Shtëpi'],
+        datasets: [{
+            label: 'Përqindja (%)',
+            data: [25, 30, 20, 10, 10, 5],
+            backgroundColor: '#0284c7'
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+            legend: { display: false }
+        }
+    }
+});
+</script>
+
+</body>
+</html>
